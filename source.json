@@ -66,9 +66,9 @@
             ],
             "versions": [
                 {
-                    "version": "6.2.61",
-                    "date": "2026-11-18",
-                    "size": 132159164,
+                    "version": "6.2.62",
+                    "date": "2026-11-30",
+                    "size": 131589494,
                     "downloadURL": "https://cdn.senyxcloud.my/ipa/com.alightcreative.motion.ipa",
                     "localizedDescription": "Hey creators! We have a quick update on this bright day: this is just to ensure that everything will work smoothly when you will be creating your masterpieces. Have an amazing time, fellas!",
                     "minOSVersion": "15.0"
