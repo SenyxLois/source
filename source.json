@@ -101,9 +101,9 @@
             ],
             "versions": [
                 {
-                    "version": "12.1.1",
-                    "date": "2026-12-16",
-                    "size": 228375475,
+                    "version": "12.1.2",
+                    "date": "2026-12-17",
+                    "size": 228373996,
                     "downloadURL": "https://cdn.senyxcloud.my/ipa/com.adobe.lrmobilephone.ipa",
                     "localizedDescription": "- Quickly find the photo you want to edit by searching for what’s in your device photos\n- Get more space to browse, edit, and share your photos in Lightroom, now optimized for iPhone Duo\n- New camera & lens support (full list at https://adobe.com/go/cameras)\n- Bug fixes & stability improvements",
                     "minOSVersion": "18.0"
