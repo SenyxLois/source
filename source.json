@@ -134,9 +134,9 @@
             ],
             "versions": [
                 {
-                    "version": "1.66",
-                    "date": "2026-12-23",
-                    "size": 184558202,
+                    "version": "1.67",
+                    "date": "2026-12-31",
+                    "size": 184585630,
                     "downloadURL": "https://cdn.senyxcloud.my/ipa/com.andyworks.camera.ipa",
                     "localizedDescription": "+ PINCH TO ZOOM | Smooth zoom with a pinch.\n+ SHUTTER WHEEL | New handy control. Just spin the shutter.\n+ ASSIGNABLE CONTROLS | Customize the camera's dials and wheels to adjust what you choose.\n+ PRIORITY MODES | New Aperture and Shutter priority modes (iPhone 18 Pro)\n+ Improved SuperRAW™ | Viewfinder preview now matches the capture exposure.",
                     "minOSVersion": "18.2"
